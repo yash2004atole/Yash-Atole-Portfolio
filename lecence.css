@@ -11,7 +11,7 @@
 }
 
 body {
-    background: linear-gradient(100deg, var(--bg), rgb(168, 137, 142));
+    background: linear-gradient(var(--bg));
 }
 
 /* ========Navbar design======= */
@@ -27,14 +27,53 @@ body {
 }
 
 .nav-menu .nav-link {
-    color: #000;
+    color: white;
     font-weight: 500;
     padding: 10px 18px;
 }
 
 .nav-menu .nav-link:hover {
     line-height: 2px;
-    color: #7d8ca3;
+    color: white;
     transform: scale(1.2px);
     transform: 0.3s;
+}
+
+.sec-1 {
+    position: absolute;
+    width: 100%;
+    height: 350px;
+    top: 200px;
+    border:2px solid #7d8ca3;
+    border-radius: 100px;
+    padding-left: 110px;
+    padding-right: 80px;
+
+}
+
+.file-1 {
+    width: 150px;
+    height: 100px;
+    border: 2px solid white;
+    border-radius: 10px;
+    float: left;
+}
+
+.p-1 {
+    /* transform: scale(.1s); */
+    color: aliceblue;
+    transition: .1s;
+}
+
+.file-2 {
+    width: 250px;
+    height: 150px;
+    border: 1px solid white;
+    border-radius: 8px;
+    float: right;
+}
+
+.p-2 {
+    color: white;
+    transition: .3s;
 }
